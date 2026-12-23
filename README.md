@@ -141,7 +141,7 @@ This repository bundles the custom **`video-studio`** router and **`reel-directo
 
 ## 🙋‍♂️ More from Mayur Rathi
 
-- **966+ General AI Agent Skills:** [mayurrathi/awesome-agent-skills](https://github.com/mayurrathi/awesome-agent-skills)
+- **51 Ultra-Curated AI Agent Super-Skills (v2.0):** [mayurrathi/awesome-agent-skills](https://github.com/mayurrathi/awesome-agent-skills)
 - **X (Twitter):** [@mayur_lyf](https://x.com/mayur_lyf)
 - **Threads:** [@techunfiltered](https://www.threads.com/@techunfiltered)
 - **GitHub:** [@mayurrathi](https://github.com/mayurrathi)
