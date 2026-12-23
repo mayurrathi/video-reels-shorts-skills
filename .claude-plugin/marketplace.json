@@ -1,0 +1,35 @@
+{
+  "name": "video-reels-shorts-skills",
+  "owner": {
+    "name": "Mayur Rathi",
+    "url": "https://github.com/mayurrathi"
+  },
+  "metadata": {
+    "description": "Consolidated AI agent skill suite for vertical 9:16 Instagram Reels, YouTube Shorts, TikTok, motion graphics, face-tracked effects, captions, pacing, and EBU video QA.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "video-studio-suite",
+      "source": "./",
+      "description": "All 14 consolidated video editing, Reels, Shorts, motion graphics, effects, pacing, and QA skills with the video-studio master router.",
+      "version": "1.1.0",
+      "skills": [
+        "./skills/video-studio",
+        "./skills/reel-director",
+        "./skills/video-edit-skill",
+        "./skills/ghost-editor",
+        "./skills/claude-shorts",
+        "./skills/claude-video-effects",
+        "./skills/bang-motion",
+        "./skills/hyperframes",
+        "./skills/explainroo",
+        "./skills/motion-skills",
+        "./skills/remotion-skills",
+        "./skills/agents-video-editing-skills",
+        "./skills/video-production",
+        "./skills/vidmoat-video-skills"
+      ]
+    }
+  ]
+}
