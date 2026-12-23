@@ -1,0 +1,34 @@
+{
+  "skill_name": "reel-director",
+  "evals": [
+    {
+      "id": "hdr-landscape-to-reels",
+      "prompt": "Edit the 4K iPhone .MOV clips in this folder into a 30-38s vertical 9:16 Instagram Reel with kinetic captions, music ducking, and full QA.",
+      "assertions": [
+        "Runs probe.py before writing an EDL",
+        "Tonemaps 10-bit HLG HDR clips to SDR BT.709 yuv420p",
+        "Outputs 1080x1920 30fps CFR H.264 + AAC with +faststart",
+        "Passes verify_media.py (-14 +/- 1.5 LUFS, TP <= -1.0 dBTP, 0 black/freeze intervals)",
+        "Inspects final contact sheet pixels and leaves original files unmodified"
+      ]
+    },
+    {
+      "id": "hindi-punjabi-nostalgia-vo",
+      "prompt": "Create an emotional nostalgic Instagram Reel from my Amritsar footage with a Hindi/Punjabi voiceover and warm piano music bed.",
+      "assertions": [
+        "Generates and audits voiceover via tts_vo.py before locking cut durations",
+        "Ducks music bed smoothly under every VO line",
+        "Keeps all captions inside Instagram Reels safe zone (y 220..1470) with zero em dashes",
+        "Never covers subject face with text or cards"
+      ]
+    },
+    {
+      "id": "qa-audit-existing-export",
+      "prompt": "Quality-check my rendered reel.mp4 before I upload it to Instagram Reels.",
+      "assertions": [
+        "Runs verify_media.py --json and reports measured LUFS, true peak, resolution, fps, and black/freeze checks",
+        "Generates a 3x2 contact sheet via contact_sheet.py and visually inspects it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {"query": "Edit these iPhone MOV clips into a 9:16 Instagram Reel with captions and music", "should_trigger": true},
+  {"query": "Make a nostalgic reel from my Amritsar videos with a Hindi voiceover", "should_trigger": true},
+  {"query": "Cut my raw footage into a YouTube Short and check loudness for -14 LUFS", "should_trigger": true},
+  {"query": "Reframe these 4K landscape videos to vertical 1080x1920 for Reels without cutting off the subject", "should_trigger": true},
+  {"query": "Create a Punjabi storytelling reel from the clips in my Downloads folder", "should_trigger": true},
+  {"query": "My iPhone HDR footage looks washed out when exported for TikTok, fix and re-render", "should_trigger": true},
+  {"query": "Build a HyperFrames motion graphics reel with kinetic typography inside the Reels safe zone", "should_trigger": true},
+  {"query": "Quality check my final_reel.mp4 for black frames, audio clipping, and safe margins", "should_trigger": true},
+  {"query": "Add a Hindi narration voiceover and ducked piano music to these travel clips", "should_trigger": true},
+  {"query": "Turn these 10 street food videos into a 35 second vertical reel with a strong hook", "should_trigger": true},
+  {"query": "Generate a brand new video of a dragon flying over Tokyo using Veo3", "should_trigger": false},
+  {"query": "Mix and master my 45-minute audio-only podcast episode in MP3 format", "should_trigger": false},
+  {"query": "Build a 3D Blender VFX explosion simulation for my short film", "should_trigger": false},
+  {"query": "Write a React dashboard with Tailwind CSS and Recharts for sales analytics", "should_trigger": false},
+  {"query": "Transcribe this 2-hour Zoom meeting into markdown action items", "should_trigger": false},
+  {"query": "Design a static Instagram carousel in Figma with 5 slides", "should_trigger": false},
+  {"query": "Create a Python script to scrape Instagram follower counts via API", "should_trigger": false},
+  {"query": "Compress 500 PNG product photos into WebP for my Next.js storefront", "should_trigger": false},
+  {"query": "Debug why my PostgreSQL migration is failing in Docker Compose", "should_trigger": false},
+  {"query": "Write an Instagram caption and 15 hashtags for a photo I already edited", "should_trigger": false}
+]
